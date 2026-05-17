@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Feliz Aniversário, Livia Emanuelly - 16 anos" />
+  <title>Feliz Aniversário, Livia 💖</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + Jost (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CORAÇÕES FLUTUANTES ========== -->
+  <div class="hearts-container" id="heartsContainer" aria-hidden="true"></div>
+
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
+    <div class="nav-logo">Livia 💖</div>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="#hero" class="nav-link">Início</a></li>
+      <li><a href="#nos-dois" class="nav-link">Nós Dois</a></li>
+      <li><a href="#sobre-ela" class="nav-link">Sobre Você</a></li>
+      <li><a href="#mensagem" class="nav-link">Mensagem</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== SEÇÃO 1: HERO ========== -->
+  <section class="hero" id="hero" aria-label="Boas-vindas">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow fade-up">16 anos · Com todo meu amor</p>
+      <h1 class="hero-title fade-up delay-1">
+        Feliz Aniversário,<br />
+        <span class="hero-name">meu amor</span>
+        <span class="hero-emoji">💖</span>
+      </h1>
+      <p class="hero-subtitle fade-up delay-2">
+        Hoje celebramos 16 anos de uma das pessoas mais especiais da minha vida!
+      </p>
+      <a href="#nos-dois" class="btn-primary fade-up delay-3" aria-label="Ver nossa história">
+        Ver nossa história
+        <span class="btn-arrow">↓</span>
+      </a>
+    </div>
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO 2: NÓS DOIS ========== -->
+  <section class="section nos-dois" id="nos-dois" aria-label="Nossa história">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Nossa história</span>
+        <h2 class="section-title">Nós dois 💑</h2>
+        <p class="section-desc">
+          Cada momento ao seu lado é um presente que guardo no coração para sempre.
+          Você transformou minha vida de formas que eu nunca imaginei ser possível.
+        </p>
+      </div>
+
+      <!-- Galeria carrossel (mobile) / grid (desktop) -->
+      <div class="gallery-wrapper">
+        <div class="gallery-track" id="galleryTrack1" role="list" aria-label="Galeria de fotos do casal">
+          <!-- Substitua as imagens pelos arquivos casal1.jpg até casal5.jpg -->
+          <div class="gallery-item fade-up" role="listitem">
+            <div class="photo-card">
+              <img src="/img/nos/nos-15anos.jpeg" alt="Foto do casal 1 — substitua por casal1.jpg" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-icon">🔍</span>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-item fade-up delay-1" role="listitem">
+            <div class="photo-card">
+              <img src="/img/nos/nos-natal.jpeg" alt="Foto do casal 2 — substitua por casal2.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+          <div class="gallery-item fade-up delay-2" role="listitem">
+            <div class="photo-card">
+              <img src="/img/nos/nos-15anos2.jpeg" alt="Foto do casal 3 — substitua por casal3.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+          <div class="gallery-item fade-up delay-3" role="listitem">
+            <div class="photo-card">
+              <img src="/img/nos/nos-primeirobuque.jpeg" alt="Foto do casal 4 — substitua por casal4.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+          <div class="gallery-item fade-up delay-4" role="listitem">
+            <div class="photo-card">
+              <img src="/img/nos/nos-trabalhadores.jpeg" alt="Foto do casal 5 — substitua por casal5.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+        </div>
+        <!-- Controles do carrossel (mobile) -->
+        <div class="carousel-controls" aria-label="Controles do carrossel">
+          <button class="carousel-btn prev" data-gallery="galleryTrack1" aria-label="Foto anterior">&#8592;</button>
+          <div class="carousel-dots" id="dots1" role="tablist" aria-label="Indicadores"></div>
+          <button class="carousel-btn next" data-gallery="galleryTrack1" aria-label="Próxima foto">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO 3: SOBRE ELA ========== -->
+  <section class="section sobre-ela" id="sobre-ela" aria-label="Sobre Livia">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Sobre você</span>
+        <h2 class="section-title">Sobre você 💖</h2>
+        <p class="section-desc">
+          Livia, você é a definição perfeita de graça, força e beleza. Sua risada
+          ilumina qualquer ambiente, seu olhar tem o poder de parar o tempo e seu
+          coração é o lugar mais bonito que já encontrei. Você é rara — e eu tenho
+          muito orgulho de estar ao seu lado.
+        </p>
+      </div>
+
+      <!-- Lista de qualidades -->
+      <div class="qualities fade-up delay-1" aria-label="Suas qualidades">
+        <span class="quality-tag">✨ Radiante</span>
+        <span class="quality-tag">💫 Inteligente</span>
+        <span class="quality-tag">🌸 Delicada</span>
+        <span class="quality-tag">💪 Forte</span>
+        <span class="quality-tag">💗 Amorosa</span>
+        <span class="quality-tag">🌟 Especial</span>
+      </div>
+
+      <!-- Galeria de fotos dela -->
+      <div class="gallery-wrapper">
+        <div class="gallery-track" id="galleryTrack2" role="list" aria-label="Galeria de fotos da Livia">
+          <!-- Substitua as imagens pelos arquivos livia1.jpg até livia5.jpg -->
+          <div class="gallery-item fade-up" role="listitem">
+            <div class="photo-card">
+              <img src="/img/ela/manuh-adorando.jpeg" alt="Foto da Livia 1 — substitua por livia1.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+          <div class="gallery-item fade-up delay-1" role="listitem">
+            <div class="photo-card">
+              <img src="/img/ela/manuh-dancando.jpeg" alt="Foto da Livia 2 — substitua por livia2.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+          <div class="gallery-item fade-up delay-2" role="listitem">
+            <div class="photo-card">
+              <img src="/img/ela/manuh-enfermeira.jpeg" alt="Foto da Livia 3 — substitua por livia3.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+          <div class="gallery-item fade-up delay-3" role="listitem">
+            <div class="photo-card">
+              <img src="/img/ela/manuh-gatinha.jpeg" alt="Foto da Livia 4 — substitua por livia4.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+          <div class="gallery-item fade-up delay-4" role="listitem">
+            <div class="photo-card">
+              <img src="/img/ela/maunh-ensaio.jpeg" alt="Foto da Livia 5 — substitua por livia5.jpg" loading="lazy" />
+              <div class="photo-overlay"><span class="photo-icon">🔍</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls" aria-label="Controles do carrossel">
+          <button class="carousel-btn prev" data-gallery="galleryTrack2" aria-label="Foto anterior">&#8592;</button>
+          <div class="carousel-dots" id="dots2" role="tablist" aria-label="Indicadores"></div>
+          <button class="carousel-btn next" data-gallery="galleryTrack2" aria-label="Próxima foto">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEÇÃO 4: MENSAGEM ESPECIAL ========== -->
+  <section class="section mensagem" id="mensagem" aria-label="Mensagem especial">
+    <div class="container container--narrow">
+      <div class="section-header fade-up">
+        <span class="section-tag">Para você</span>
+        <h2 class="section-title">Mensagem especial 💌</h2>
+      </div>
+
+      <div class="letter fade-up delay-1" role="article" aria-label="Carta especial">
+        <div class="letter-inner">
+          <p class="letter-greeting">Meu amor,</p>
+          <p>
+            Hoje você completa 16 anos — e eu quero que cada detalhe deste dia seja
+            tão bonito quanto você merece. Não existem palavras suficientes no
+            dicionário para descrever o que sinto quando estou com você, mas vou
+            tentar, porque você merece ouvir isso sempre.
+          </p>
+          <p>
+            Desde o primeiro dia em que você entrou na minha vida, tudo ficou mais
+            colorido. Você trouxe leveza, alegria e um amor que eu nunca imaginei
+            encontrar. Cada olhar seu me diz mais do que mil palavras poderiam
+            dizer. Cada sorriso que você dá é a melhor coisa que eu já vi.
+          </p>
+          <p>
+            Você cresce com tanta graça, tanta inteligência e tanta força. Tenho
+            orgulho de quem você está se tornando — e amo cada versão sua: a
+            animada, a pensativa, a sonhadora, a guerreira. Todas elas são
+            incríveis. Todas elas são você.
+          </p>
+          <p>
+            Que este aniversário seja o começo de um ano cheio de realizações,
+            sorrisos, bênçãos e muito amor. Eu estarei aqui, do seu lado, em cada
+            passo — porque ao seu lado é exatamente onde eu quero estar.
+          </p>
+          <p class="letter-closing">
+            Com todo o meu amor, sempre e para sempre. 💖
+          </p>
+          <div class="letter-signature">
+            <span>Com amor,</span>
+            <span class="signature-name">Seu amor 🌸</span>
+          </div>
+        </div>
+        <div class="letter-decoration" aria-hidden="true">
+          <span>💌</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-verse fade-up">
+        <span class="verse-icon">📖</span>
+        <blockquote>
+          <p>
+            "Roubaste o meu coração, minha irmã, noiva minha; roubaste o meu coração
+            com um só dos teus olhares."
+          </p>
+          <cite>Cantares 4:9</cite>
+        </blockquote>
+      </div>
+      <div class="footer-hearts" aria-hidden="true">💖 💕 💖</div>
+      <p class="footer-credit">Feito com amor para Livia Emanuelly · 16 anos 🎂</p>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização da foto" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar visualização">✕</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">&#8592;</button>
+    <div class="lightbox-content">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="Foto em tamanho completo" />
+    </div>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Próxima foto">&#8594;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
